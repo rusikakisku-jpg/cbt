@@ -1,0 +1,1 @@
+<?php $f='index.php';$c=file_get_contents($f);file_put_contents($f,str_replace('<?php','<?php ob_start();',$c));$f2='pages/exam_list.php';$c2=file_get_contents($f2);file_put_contents($f2,str_replace('page=edit_exam','page=edit_exam&return=exam_list',$c2));echo "DONE"; ?>
